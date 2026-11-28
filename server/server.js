@@ -1,7 +1,4 @@
-/**
- * Online Library Management System - Node.js Express Backend
- * Cloud Services: Azure App Service, Azure Cosmos DB, Azure Blob Storage
- */
+
 const express = require('express');
 const cors = require('cors');
 const path = require('path');

@@ -1,7 +1,4 @@
-/**
- * Azure Cosmos DB Integration Module
- * SDK: @azure/cosmos (NoSQL Core API)
- */
+
 const { CosmosClient } = require('@azure/cosmos');
 const mockData = require('./mockData');
 
@@ -54,7 +51,7 @@ async function initCosmos() {
         // Seed initial books if container is empty
         const { resources: existingBooks } = await booksContainer.items.readAll().fetchAll();
         if (existingBooks.length === 0) {
-            console.log('🌱 Seeding initial book catalog into Cosmos DB...');
+            console.log(' Seeding initial book catalog into Cosmos DB...');
             for (const book of mockData.books) {
                 await booksContainer.items.create(book);
             }
