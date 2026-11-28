@@ -8,8 +8,8 @@ on:
   workflow_dispatch:
 
 env:
-  NODE_VERSION: '20.x'
-  APP_NAME: 'app-library-portal-prod'
+  NODE_VERSION: '22.x'
+  APP_NAME: 'app-library-rohan'
 
 jobs:
   build-and-deploy:
