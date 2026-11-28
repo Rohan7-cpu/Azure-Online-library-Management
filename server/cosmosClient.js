@@ -24,7 +24,7 @@ async function initCosmos() {
 
     try {
         client = new CosmosClient({ endpoint, key });
-        const { database: db } = await client.databases.createIfNotExists({ id: databaseId });
+        const { database: db } = await client.databases.createIfNotExists({ id: databaseId, throughput: 400 });
         database = db;
 
         // Container 1: Books (Partition Key: /genre)
