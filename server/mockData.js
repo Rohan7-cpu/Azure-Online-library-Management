@@ -1,6 +1,4 @@
-/**
- * Initial Catalog Dataset for Azure Cosmos DB (No dummy loans or dummy sessions)
- */
+
 module.exports = {
     books: [
         {
@@ -11,7 +9,7 @@ module.exports = {
             publisher: 'Prentice Hall',
             publicationYear: 2008,
             genre: 'Computer Science',
-            coverImageURL: 'https://images.unsplash.com/photo-1532012164546-f432f2e3777f?w=500&q=80',
+            coverImageURL: 'https://stlibrary24027.blob.core.windows.net/book-covers/cover-book-1-clean-code--a-handbo.jpg',
             totalCopies: 5,
             availableCopies: 5,
             shelfLocation: 'A1-04',
@@ -25,7 +23,7 @@ module.exports = {
             publisher: 'Addison-Wesley',
             publicationYear: 2018,
             genre: 'Computer Science',
-            coverImageURL: 'https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=500&q=80',
+            coverImageURL: 'https://stlibrary24027.blob.core.windows.net/book-covers/cover-book-2-effective-java--3rd-.jpg',
             totalCopies: 4,
             availableCopies: 4,
             shelfLocation: 'A2-12',
@@ -39,7 +37,7 @@ module.exports = {
             publisher: 'O’Reilly Media',
             publicationYear: 2008,
             genre: 'Computer Science',
-            coverImageURL: 'https://images.unsplash.com/photo-1512820790803-83ca734da794?w=500&q=80',
+            coverImageURL: 'https://stlibrary24027.blob.core.windows.net/book-covers/cover-book-3-javascript--the-good.jpg',
             totalCopies: 3,
             availableCopies: 3,
             shelfLocation: 'B1-02',
@@ -53,7 +51,7 @@ module.exports = {
             publisher: 'Harper',
             publicationYear: 2015,
             genre: 'History',
-            coverImageURL: 'https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=500&q=80',
+            coverImageURL: 'https://stlibrary24027.blob.core.windows.net/book-covers/cover-book-4-sapiens--a-brief-his.jpg',
             totalCopies: 6,
             availableCopies: 6,
             shelfLocation: 'C3-08',
@@ -67,7 +65,7 @@ module.exports = {
             publisher: 'Basic Books',
             publicationYear: 2013,
             genre: 'Philosophy',
-            coverImageURL: 'https://images.unsplash.com/photo-1495446815901-a7297e633e8d?w=500&q=80',
+            coverImageURL: 'https://stlibrary24027.blob.core.windows.net/book-covers/cover-book-5-the-design-of-everyd.jpg',
             totalCopies: 3,
             availableCopies: 3,
             shelfLocation: 'D1-15',
@@ -81,7 +79,7 @@ module.exports = {
             publisher: 'W. W. Norton',
             publicationYear: 2017,
             genre: 'Science',
-            coverImageURL: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=500&q=80',
+            coverImageURL: 'https://stlibrary24027.blob.core.windows.net/book-covers/cover-book-6-astrophysics-for-peo.jpg',
             totalCopies: 4,
             availableCopies: 4,
             shelfLocation: 'S2-05',
