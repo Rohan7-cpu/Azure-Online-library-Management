@@ -1,0 +1,38 @@
+{
+  "name": "azure-online-library-system",
+  "version": "2.0.0",
+  "description": "Cloud-Native Online Library Management System built with React, Azure App Service, Azure Cosmos DB, and Azure Blob Storage",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "build:client": "cd client && npm install && npm run build",
+    "build": "cd client && npm install && npm run build",
+    "dev:server": "node server/server.js",
+    "dev:client": "cd client && npm run dev",
+    "install:all": "npm install && cd client && npm install"
+  },
+  "keywords": [
+    "react",
+    "azure",
+    "azure-app-service",
+    "azure-cosmos-db",
+    "azure-blob-storage",
+    "github-actions",
+    "library-system"
+  ],
+  "author": "Student Cloud Engineering Team",
+  "license": "MIT",
+  "dependencies": {
+    "@azure/cosmos": "^4.0.0",
+    "@azure/storage-blob": "^12.17.0",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^1.4.5-lts.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
