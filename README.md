@@ -20,6 +20,8 @@ A production-grade, cloud-native Online Library Management System developed with
 
 ## 🏗️ Cloud-Native Architecture
 
+![Cloud Architecture Flowchart](./architecture_flowchart.png)
+
 ```text
                      ┌────────────────────────────────────────┐
                      │          React 18 Frontend SPA         │
